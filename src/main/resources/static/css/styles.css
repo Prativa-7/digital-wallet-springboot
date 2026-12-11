@@ -1,0 +1,32 @@
+:root { --navy: #0F2854; --blue: #1C4D8D; --sky: #4988C4; --steel: rgb(70,130,180); }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f7fa; color: #14213d; }
+nav:not(:empty) { background: var(--navy); padding: 12px 24px; display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+nav a { color: #fff; text-decoration: none; }
+nav button { margin-left: auto; background: var(--steel); }
+main { max-width: 1000px; margin: auto; padding: 16px; }
+h1, h2 { color: var(--navy); }
+.card { background: #fff; border: 1px solid #dbe3ee; border-radius: 10px; padding: 20px; margin-bottom: 16px; }
+.narrow { max-width: 420px; }
+.summary { border-left: 6px solid var(--sky); display: grid; gap: 6px; justify-items: start; }
+.summary strong { font-size: 2rem; color: var(--blue); }
+.grid, .filters { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; }
+.grid > * { flex: 1 1 300px; }
+label { display: block; margin-bottom: 12px; font-weight: 600; }
+label[hidden] { display: none; }
+input, select { display: block; width: 100%; margin-top: 4px; padding: 9px; border: 1px solid #aab8cc; border-radius: 6px; font: inherit; }
+button { background: var(--blue); color: #fff; border: 0; border-radius: 6px; padding: 9px 16px; cursor: pointer; font: inherit; }
+button:disabled { opacity: .5; cursor: default; }
+.tabs { display: flex; gap: 8px; margin-bottom: 16px; }
+.tabs button { background: #e6edf7; color: var(--navy); }
+.tabs button.on { background: var(--navy); color: #fff; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 9px; border-bottom: 1px solid #dbe3ee; white-space: nowrap; }
+th { color: var(--blue); }
+.badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: .8rem; font-weight: 700; }
+.ACTIVE, .COMPLETED { background: #dcf5e5; color: #12632f; }
+.FROZEN, .FAILED { background: #fde4e4; color: #9b1c1c; }
+#msg:not(:empty) { padding: 10px; border-radius: 6px; background: #fde4e4; color: #9b1c1c; }
+#msg.ok:not(:empty) { background: #dcf5e5; color: #12632f; }
+.pager { display: flex; gap: 12px; align-items: center; }

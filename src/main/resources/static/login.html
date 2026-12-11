@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in · Digital Wallet</title><link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<nav id="nav"></nav>
+<main>
+<h1>Sign in</h1>
+<p id="msg" role="alert"></p>
+<div class="card narrow"><div class="tabs"><button type="button" id="loginTab" class="on">Login</button><button type="button" id="regTab">Register</button></div>
+<form id="authForm"><label class="reg" hidden>Full name<input name="fullName" maxlength="100"></label>
+<label>Email<input name="email" type="email" required></label>
+<label>Password<input name="password" type="password" maxlength="72" required></label>
+<label class="reg" hidden>Account type<select name="role"><option value="ROLE_USER">Personal</option><option value="ROLE_MERCHANT">Merchant</option></select></label>
+<button id="submit">Login</button></form></div>
+</main>
+<script src="/js/api.js"></script><script src="/js/auth.js"></script>
+</body>
+</html>

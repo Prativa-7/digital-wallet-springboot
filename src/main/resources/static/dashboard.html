@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard · Digital Wallet</title><link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<nav id="nav"></nav>
+<main>
+<h1>Dashboard</h1>
+<p id="msg" role="alert"></p>
+<div class="card summary"><small>Available balance</small><strong id="balance">…</strong><span id="status"></span></div>
+<div class="grid"><form id="topup" class="card"><h2>Load Funds</h2><label>Amount (NPR)<input name="amount" type="number" min="1" step="0.01" required></label><label>Remarks<input name="remarks" maxlength="255"></label><button>Load</button></form>
+<form id="transfer" class="card"><h2>Send Money / Pay Merchant</h2><label>Recipient email<input name="receiverEmail" type="email" required></label><label>Amount (NPR)<input name="amount" type="number" min="1" step="0.01" required></label><label>Remarks<input name="remarks" maxlength="255"></label><button>Send</button></form></div>
+</main>
+<script src="/js/api.js"></script><script src="/js/dashboard.js"></script>
+</body>
+</html>
